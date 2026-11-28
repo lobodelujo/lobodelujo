@@ -932,6 +932,7 @@ function pintarGrilla() {
           ${badge(p)}
         </button>
         ${botonFavorito(p)}
+        ${p.disponible ? `<button class="card-comprar" data-comprar="${esc(p.id)}">Comprar ahora</button>` : ""}
         <button class="card-info" data-abrir="${esc(p.id)}">
           <h3>${esc(p.nombre)}</h3>
           ${tallasHtml(p, "tarjeta-tallas") || (p.disponible ? "" : `<span class="tarjeta-tallas">Agotado</span>`)}
@@ -994,6 +995,8 @@ $("#buscar").addEventListener("input", (e) => { texto = e.target.value; pintarGr
 $("#grilla").addEventListener("click", (e) => {
   const fav = e.target.closest("[data-fav]");
   if (fav) { cambiarFavorito(fav.dataset.fav); return; }
+  const comprar = e.target.closest("[data-comprar]");
+  if (comprar) { abrirCompraRapida(comprar.dataset.comprar); return; }
   const b = e.target.closest("[data-abrir]");
   if (!b) return;
   const abrir = () => { location.hash = "producto=" + b.dataset.abrir; };
@@ -1443,6 +1446,75 @@ $("#elegir-envio").addEventListener("click", async (e) => {
   else location.href = linkWa(texto);
 });
 
+// ---------- Compra rápida: botón "Comprar ahora" de cada tarjeta ----------
+// Abre una ventana abajo con color, talla y cantidad, y "Añadir al carrito", sin entrar a la ficha
+let rapida = null;
+function abrirCompraRapida(id) {
+  const p = buscarProducto(id);
+  if (!p || !p.disponible) return;
+  rapida = {
+    p,
+    talla: p.tallas.length === 1 ? p.tallas[0] : null,
+    color: p.colores.length === 1 ? p.colores[0] : null,
+    cant: 1,
+  };
+  pintarCompraRapida();
+  $("#compra-rapida").hidden = false;
+  document.body.classList.add("bloqueado");
+}
+function cerrarCompraRapida() {
+  if ($("#compra-rapida").hidden) return;
+  $("#compra-rapida").hidden = true;
+  rapida = null;
+  if ($("#modal").hidden && $("#bolsa").hidden) document.body.classList.remove("bloqueado");
+}
+function pintarCompraRapida(falta = "") {
+  const { p } = rapida;
+  const grupo = (nombre, clave, valores) => !valores.length ? "" :
+    `<div class="opcion"><h4><span>${nombre}: <b>${esc(rapida[clave] || "elige una")}</b></span></h4>
+      <div class="opciones">${valores
+        .map((v) => `<button data-ropt="${clave}" data-val="${esc(v)}" aria-pressed="${rapida[clave] === v}">${esc(v)}</button>`)
+        .join("")}</div></div>`;
+  $("#rapida-cuerpo").innerHTML = `
+    <div class="rapida-prod">
+      ${imgTag((p.fotos || [])[0], p.nombre, "", 200)}
+      <div><p class="rapida-nombre">${esc(p.nombre)}</p><p class="precio">${precioHtml(p)}</p></div>
+    </div>
+    ${grupo("Color", "color", p.colores)}
+    ${grupo("Talla", "talla", p.tallas)}
+    <div class="opcion"><h4>Cantidad</h4>
+      <div class="cantidad"><button data-rcant="-1" aria-label="Menos">−</button><span>${rapida.cant}</span><button data-rcant="1" aria-label="Más">+</button></div>
+    </div>
+    <p class="aviso-opcion">${esc(falta)}</p>
+    <div class="rapida-botones">
+      <button class="btn btn-borde" data-cerrar-rapida>Cancelar</button>
+      <button class="btn btn-oro" data-rapida-agregar>Añadir al carrito</button>
+    </div>
+    <button class="compartir" data-rapida-ver>Ver fotos y detalles</button>`;
+}
+$("#compra-rapida").addEventListener("click", (e) => {
+  if (e.target.closest("[data-cerrar-rapida]")) { cerrarCompraRapida(); return; }
+  if (!rapida) return;
+  const opt = e.target.closest("[data-ropt]");
+  if (opt) { rapida[opt.dataset.ropt] = opt.dataset.val; pintarCompraRapida(); return; }
+  const c = e.target.closest("[data-rcant]");
+  if (c) { rapida.cant = Math.max(1, Math.min(20, rapida.cant + Number(c.dataset.rcant))); pintarCompraRapida(); return; }
+  if (e.target.closest("[data-rapida-ver]")) {
+    const id = rapida.p.id;
+    cerrarCompraRapida();
+    location.hash = "producto=" + id;
+    return;
+  }
+  if (e.target.closest("[data-rapida-agregar]")) {
+    const { p } = rapida;
+    if (p.colores.length && !rapida.color) { pintarCompraRapida("Elige un color"); return; }
+    if (p.tallas.length && !rapida.talla) { pintarCompraRapida("Elige una talla"); return; }
+    agregarABolsa({ id: p.id, talla: rapida.talla, color: rapida.color, cant: rapida.cant });
+    cerrarCompraRapida();
+    aviso("Agregado al carrito 🛒");
+  }
+});
+
 // ---------- Avisos, teclado y links directos ----------
 let avisoTimer;
 function aviso(msg) {
@@ -1460,6 +1532,7 @@ document.addEventListener("keydown", (e) => {
     if (e.key === "ArrowRight") moverVisor(1);
     return;
   }
+  if (e.key === "Escape" && !$("#compra-rapida").hidden) { cerrarCompraRapida(); return; }
   if (e.key === "Escape") { if (!$("#modal").hidden) cerrarProducto(); else cerrarBolsa(); }
   if (actual && e.key === "ArrowLeft") moverFoto(-1);
   if (actual && e.key === "ArrowRight") moverFoto(1);
