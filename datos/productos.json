@@ -7,6 +7,28 @@
       "vitrina": false,
       "descripcion": ">100% algodón\n>cuello redondo\n>logo en serigrafia adelante y atrás\n>lavar a mano",
       "fotos": [
+        "img/productos/20261128-201732-nik-1.jpg",
+        "img/productos/20261128-201741-ayy-3.jpg",
+        "img/productos/20261128-201736-lk8-2.jpg"
+      ],
+      "colores": [
+        "BLANCO"
+      ],
+      "categoria": "Poleras",
+      "disponible": true,
+      "etiqueta": "Nuevo",
+      "fotoMedidas": "img/productos/20261128-201708-o0w-medidas-polera.jpg",
+      "tallas": [
+        "L"
+      ]
+    },
+    {
+      "perchero": false,
+      "precio": 44000,
+      "nombre": "OFF WHITE",
+      "vitrina": false,
+      "descripcion": ">100% algodón\n>cuello redondo\n>logo en serigrafia adelante y atrás\n>lavar a mano",
+      "fotos": [
         "img/productos/20261128-201449-frs-1.jpg",
         "img/productos/20261128-201459-6x5-3.jpg",
         "img/productos/20261128-201455-ck1-2.jpg"
