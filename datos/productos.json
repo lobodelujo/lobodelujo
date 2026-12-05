@@ -598,11 +598,15 @@
       "medidasTallas": [
         {
           "talla": "L",
-          "foto": "img/productos/20261205-004621-kb3-medidas-polera.jpg"
+          "foto": "img/productos/20261205-194034-mul-medidas-polera.jpg"
+        },
+        {
+          "talla": "XL",
+          "foto": "img/productos/20261205-193836-5c0-medidas-polera.jpg"
         }
       ],
       "tallas": [
-        "XL"
+        "L"
       ]
     },
     {
