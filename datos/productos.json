@@ -1,6 +1,39 @@
 {
   "productos": [
     {
+      "perchero": true,
+      "fotoPerchero": "img/productos/20261205-000843-ahr-1.jpg",
+      "fotoPercheroLado": "img/productos/20261205-000835-cag-3.jpg",
+      "fotoPercheroEspalda": "img/productos/20261205-000847-a2g-2.jpg",
+      "precio": 44000,
+      "nombre": "SUPREME",
+      "vitrina": false,
+      "descripcion": ">100% algodón\n>cuello redondo\n>logo cocido sobre la prenda adelante\n>bordado\n>lavar a mano",
+      "precioAntes": "",
+      "fotos": [
+        "img/productos/20261205-001604-0k1-1.jpg",
+        "img/productos/20261205-001609-w6d-2.jpg",
+        "img/productos/20261205-001614-26r-3.jpg"
+      ],
+      "colores": [
+        "VERDE / BLANCO"
+      ],
+      "categoria": "Poleras",
+      "disponible": true,
+      "etiqueta": "Nuevo",
+      "fotoMedidas": "img/productos/20261205-001448-i8b-medidas-polera.jpg",
+      "medidasTallas": [
+        {
+          "talla": "L",
+          "foto": "img/productos/20261205-001517-gf2-medidas-polera.jpg"
+        }
+      ],
+      "tallas": [
+        "M",
+        "L"
+      ]
+    },
+    {
       "perchero": false,
       "precio": 44000,
       "nombre": "OFF WHITE",
