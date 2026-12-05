@@ -3,6 +3,29 @@
     {
       "perchero": false,
       "precio": 44000,
+      "nombre": "VALENTINO",
+      "vitrina": false,
+      "descripcion": ">100% algodón\n>cuello redondo\n>logo en alta densidad adelante y atrás\n>lavar a mano",
+      "fotos": [
+        "img/productos/20261205-013319-j5z-2.jpg",
+        "img/productos/20261205-013325-tjg-4.jpg",
+        "img/productos/20261205-013330-xke-3.jpg",
+        "img/productos/20261205-013335-60t-1.jpg"
+      ],
+      "colores": [
+        "BLANCO"
+      ],
+      "categoria": "Poleras",
+      "disponible": true,
+      "etiqueta": "Nuevo",
+      "fotoMedidas": "img/productos/20261205-013247-ett-medidas-polera.jpg",
+      "tallas": [
+        "L"
+      ]
+    },
+    {
+      "perchero": false,
+      "precio": 44000,
       "nombre": "ROUGHPLAY",
       "vitrina": false,
       "descripcion": ">100% algodón\n>cuello redondo\n>logo serigrafia al tacto \n>brillantes\n>lavar a mano\n>desgastes",
