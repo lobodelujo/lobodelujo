@@ -3279,7 +3279,8 @@ pintarContadorFavoritos();
 revisarHash();
 // Si se llegó con un link de categoría o talla, la página baja directo a esa lista
 if (vistaPedida && !location.hash.startsWith("#producto=")) {
-  const bajar = () => window.scrollTo({ top: $("#catalogo").getBoundingClientRect().top + scrollY - $(".barra").offsetHeight, behavior: "auto" });
+  // "instant": la página tiene scroll-behavior suave en el CSS y con "auto" el salto a veces quedaba a medias
+  const bajar = () => window.scrollTo({ top: $("#catalogo").getBoundingClientRect().top + scrollY - $(".barra").offsetHeight, behavior: "instant" });
   requestAnimationFrame(bajar);
   setTimeout(bajar, 700);
 }
