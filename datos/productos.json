@@ -1806,27 +1806,6 @@
     },
     {
       "precio": 44000,
-      "nombre": "BALENCIAGA",
-      "descripcion": ">100% algodón\n>cuello redondo\n> diseño adelante y atrás \n>estampado y alto relieve  ",
-      "fotos": [
-        "img/productos/20261019-211456-ndj-2.jpg",
-        "img/productos/20261019-211505-5vg-3.jpg",
-        "img/productos/20261019-211508-2d6-4.jpg",
-        "img/productos/20261019-211511-vyq-1.jpg"
-      ],
-      "colores": [
-        "negro"
-      ],
-      "categoria": "Poleras",
-      "disponible": true,
-      "etiqueta": "",
-      "fotoMedidas": "img/productos/20261113-165432-21n-medidas-polera.jpg",
-      "tallas": [
-        "L"
-      ]
-    },
-    {
-      "precio": 44000,
       "nombre": "GUCCI",
       "descripcion": ">cuello redondo\n>100% algodón\n>logo en el pecho en alto relieve\n>logo cocido en la espalda",
       "fotos": [
