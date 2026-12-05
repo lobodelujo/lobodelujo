@@ -1,10 +1,26 @@
 {
   "productos": [
     {
-      "disponible": true,
       "perchero": false,
+      "precio": 44000,
+      "nombre": "LOUIS VUITTON",
       "vitrina": false,
-      "nombre": ""
+      "descripcion": ">100% algodón\n>cuello redondo\n>logo cocido sobre la prenda adelante\n>bordado\n>lavar a mano",
+      "precioAntes": 0,
+      "fotos": [
+        "img/productos/20261205-005427-6mc-1.jpg",
+        "img/productos/20261205-005434-uld-3.jpg",
+        "img/productos/20261205-005438-zc4-2.jpg"
+      ],
+      "colores": [
+        "NEGRO"
+      ],
+      "categoria": "Poleras",
+      "disponible": true,
+      "fotoMedidas": "img/productos/20261205-005354-4zu-medidas-polera.jpg",
+      "tallas": [
+        "L"
+      ]
     },
     {
       "perchero": false,
