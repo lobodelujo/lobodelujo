@@ -3,6 +3,29 @@
     {
       "perchero": false,
       "precio": 44000,
+      "nombre": "ROUGHPLAY",
+      "vitrina": false,
+      "descripcion": ">100% algodón\n>cuello redondo\n>logo serigrafia al tacto \n>brillantes\n>lavar a mano\n>desgastes",
+      "precioAntes": 0,
+      "fotos": [
+        "img/productos/20261205-012940-hpf-5.jpg",
+        "img/productos/20261205-012955-fit-3.jpg",
+        "img/productos/20261205-012951-61a-2.jpg",
+        "img/productos/20261205-013000-fcq-1.jpg"
+      ],
+      "colores": [
+        "GRIS"
+      ],
+      "categoria": "Poleras",
+      "disponible": true,
+      "fotoMedidas": "img/productos/20261205-012901-wo2-medidas-polera.jpg",
+      "tallas": [
+        "L"
+      ]
+    },
+    {
+      "perchero": false,
+      "precio": 44000,
       "nombre": "GODSPEED",
       "vitrina": false,
       "descripcion": ">100% algodón\n>cuello redondo\n>logo serigrafia al tacto\n>lavar a mano",
