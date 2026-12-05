@@ -598,10 +598,6 @@
       "fotoMedidas": "img/productos/20261113-183830-qds-medidas-polera.jpg",
       "medidasTallas": [
         {
-          "talla": "L",
-          "foto": "img/productos/20261205-194034-mul-medidas-polera.jpg"
-        },
-        {
           "talla": "XL",
           "foto": "img/productos/20261205-193836-5c0-medidas-polera.jpg"
         }
