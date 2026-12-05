@@ -579,7 +579,8 @@ function pintarTallas() {
     .sort(ordenarTallas);
   const caja = $("#filtro-tallas");
   // En "Ver todo" se mezclan sistemas de tallas, así que el subfiltro aparece al elegir una categoría
-  caja.hidden = sinCategoria() || tallas.length < 2;
+  // (o en "Ver todo" cuando se llegó con un link de talla, para poder volver a "Todas")
+  caja.hidden = (sinCategoria() && !(filtro === TODO && filtroTalla)) || tallas.length < 2;
   if (caja.hidden) return;
   caja.innerHTML =
     `<span class="etiqueta-talla">Talla</span>` +
@@ -910,6 +911,8 @@ function pintarGrilla() {
   // En Inicio sin búsqueda se ve la portada por categorías; si no, la grilla (en "Ver todo", con todos los productos
   // de todas las categorías, en el orden del panel)
   const inicio = filtro === INICIO && !q;
+  anotarVista();
+  $("#vista-link").hidden = inicio || !!q || filtro === FAVORITOS;
   $("#editorial").hidden = !inicio;
   $("#vista").hidden = inicio;
   if (inicio) return;
@@ -920,8 +923,12 @@ function pintarGrilla() {
       (!filtroTalla || (p.tallas || []).includes(filtroTalla)) &&
       (!q || `${p.nombre} ${p.categoria} ${p.descripcion}`.toLowerCase().includes(q))
   );
-  $("#vista-titulo").textContent = q ? `${sinCategoria() ? "" : filtro + " · "}“${texto.trim()}”` : filtro;
-  $("#vista-cuenta").textContent = lista.length === 1 ? "1 producto" : `${lista.length} productos`;
+  $("#vista-titulo").textContent = q
+    ? `${sinCategoria() ? "" : filtro + " · "}“${texto.trim()}”`
+    : filtroTalla && sinCategoria() ? `Talla ${filtroTalla}` : filtro;
+  // Con categoría + talla, la talla va junto al conteo (en el título no cabe en una línea del celular)
+  $("#vista-cuenta").textContent = (filtroTalla && !sinCategoria() && !q ? `Talla ${filtroTalla} · ` : "") +
+    (lista.length === 1 ? "1 producto" : `${lista.length} productos`);
   $("#grilla").innerHTML = lista
     .map((p) => {
       const f = p.fotos || [];
@@ -3225,6 +3232,42 @@ function prepararRuta() {
   });
 }
 
+// ---------- Links de categoría y talla ----------
+// Para mandarle a un cliente solo una parte del catálogo:
+//   lobodelujo.cl/?ver=gorras · lobodelujo.cl/?talla=L (todas las categorías) · lobodelujo.cl/?ver=poleras&talla=L
+// La barra de direcciones se va actualizando sola al elegir categoría o talla, y en la lista está el botón
+// "Copiar link de esta lista".
+const slugVista = (s) => String(s).normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase().trim().replace(/\s+/g, "-");
+function linkVista() {
+  const p = new URLSearchParams();
+  if (filtro !== INICIO && filtro !== FAVORITOS && !(filtro === TODO && filtroTalla)) p.set("ver", filtro === TODO ? "todo" : slugVista(filtro));
+  if (filtroTalla && filtro !== INICIO && filtro !== FAVORITOS) p.set("talla", filtroTalla);
+  const q = p.toString();
+  return location.origin + "/" + (q ? "?" + q : "");
+}
+function anotarVista() {
+  const u = new URL(linkVista());
+  const nueva = u.pathname + u.search + location.hash;
+  if (nueva !== location.pathname + location.search + location.hash) history.replaceState(history.state, "", nueva);
+}
+const vistaPedida = (() => {
+  const p = new URLSearchParams(location.search);
+  const ver = slugVista(p.get("ver") || ""), talla = (p.get("talla") || "").trim().toLowerCase();
+  if (!ver && !talla) return false;
+  const cat = ver === "todo" || ver === "ver-todo" ? TODO : categorias().find((c) => slugVista(c) === ver);
+  filtro = cat || TODO;
+  if (talla) {
+    const enVista = PRODUCTOS.filter((x) => filtro === TODO || x.categoria === filtro);
+    filtroTalla = [...new Set(enVista.flatMap((x) => x.tallas || []))].find((t) => t.toLowerCase() === talla) || talla.toUpperCase();
+  }
+  return true;
+})();
+$("#vista-link").addEventListener("click", async () => {
+  const url = linkVista();
+  try { await navigator.clipboard.writeText(url); aviso("Link copiado 🔗"); }
+  catch { prompt("Copia este link:", url); }
+});
+
 pintarFiltros();
 pintarTallas();
 pintarEditorial();
@@ -3234,6 +3277,12 @@ pintarGrilla();
 pintarBolsa();
 pintarContadorFavoritos();
 revisarHash();
+// Si se llegó con un link de categoría o talla, la página baja directo a esa lista
+if (vistaPedida && !location.hash.startsWith("#producto=")) {
+  const bajar = () => window.scrollTo({ top: $("#catalogo").getBoundingClientRect().top + scrollY - $(".barra").offsetHeight, behavior: "auto" });
+  requestAnimationFrame(bajar);
+  setTimeout(bajar, 700);
+}
 
 // ---------- Siempre al día ----------
 // Cuando el cliente vuelve al catálogo (desde WhatsApp, Instagram, otra app o la app instalada), se revisa si la
