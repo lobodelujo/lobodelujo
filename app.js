@@ -2943,7 +2943,23 @@ function prepararVitrina() {
     else { sonidoToque(); irA(it.i); }
   }
 
+  // Limpia el borde de la foto: los PNG sin fondo de Canva dejan un velo casi invisible alrededor que, al
+  // agrandar la foto mientras gira, algunos celulares estiran hasta el borde y se ve como una rayita rosada.
+  // Se borra ese velo (lo casi transparente) y se deja 1 px de aire vacío en todo el contorno.
+  function limpiarBorde(lienzo) {
+    const g = lienzo.getContext("2d", { willReadFrequently: true }), w = lienzo.width, h = lienzo.height;
+    let datos;
+    try { datos = g.getImageData(0, 0, w, h); } catch { return; }
+    const d = datos.data;
+    for (let i = 0; i < w * h; i++) {
+      const x = i % w, y = (i - x) / w;
+      if (d[i * 4 + 3] < 24 || x === 0 || y === 0 || x === w - 1 || y === h - 1) d[i * 4] = d[i * 4 + 1] = d[i * 4 + 2] = d[i * 4 + 3] = 0;
+    }
+    g.putImageData(datos, 0, 0);
+  }
+
   function crearItem(p, rec) {
+    limpiarBorde(rec.lienzo);
     const el = document.createElement("button");
     el.type = "button";
     el.className = "giro";
