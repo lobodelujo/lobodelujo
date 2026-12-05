@@ -3,6 +3,29 @@
     {
       "perchero": false,
       "precio": 44000,
+      "nombre": "GODSPEED",
+      "vitrina": false,
+      "descripcion": ">100% algodón\n>cuello redondo\n>logo serigrafia al tacto\n>lavar a mano",
+      "fotos": [
+        "img/productos/20261205-012511-ixe-4.jpg",
+        "img/productos/20261205-012516-z4d-1.jpg",
+        "img/productos/20261205-012520-10l-3.jpg",
+        "img/productos/20261205-012524-1aq-2.jpg"
+      ],
+      "colores": [
+        "NEGRO"
+      ],
+      "categoria": "Poleras",
+      "disponible": true,
+      "fotoMedidas": "img/productos/20261205-012426-sj5-medidas-polera.jpg",
+      "medidasTallas": [],
+      "tallas": [
+        "L"
+      ]
+    },
+    {
+      "perchero": false,
+      "precio": 44000,
       "nombre": "GIVENCHY",
       "vitrina": false,
       "descripcion": ">100% algodón\n>cuello redondo\n>logo alta densidad adelante y atrás\n>lavar a mano",
