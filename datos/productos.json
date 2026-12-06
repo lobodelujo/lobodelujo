@@ -19,15 +19,9 @@
       "disponible": true,
       "etiqueta": "Nuevo",
       "fotoMedidas": "img/productos/20261205-202923-det-medidas-polera.jpg",
-      "medidasTallas": [
-        {
-          "talla": "XL",
-          "foto": "img/productos/20261205-203042-2t9-medidas-polera.jpg"
-        }
-      ],
+      "medidasTallas": [],
       "tallas": [
-        "M",
-        "XL"
+        "M"
       ]
     },
     {
