@@ -3,6 +3,27 @@
     {
       "perchero": false,
       "precio": 44000,
+      "nombre": "GODSPEED",
+      "vitrina": false,
+      "fotos": [
+        "img/productos/20261210-181700-xhk-1.jpg",
+        "img/productos/20261210-181704-xc6-2.jpg",
+        "img/productos/20261210-181708-gd0-3.jpg"
+      ],
+      "colores": [
+        "NEGRO"
+      ],
+      "categoria": "Poleras",
+      "disponible": true,
+      "etiqueta": "Nuevo",
+      "fotoMedidas": "img/productos/20261210-181638-mu1-medidas-polera.jpg",
+      "tallas": [
+        "L"
+      ]
+    },
+    {
+      "perchero": false,
+      "precio": 44000,
       "nombre": "BALENCIAGA",
       "vitrina": false,
       "descripcion": ">100% algodón\n>cuello redondo\n>logo alta densidad puff adelante y atrás\n>lavar a mano",
