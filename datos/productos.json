@@ -3,6 +3,35 @@
     {
       "perchero": false,
       "precio": 44000,
+      "nombre": "BALENCIAGA",
+      "vitrina": false,
+      "descripcion": ">100% algodón\n>cuello redondo\n>logo alta densidad puff adelante y atrás\n>lavar a mano",
+      "fotos": [
+        "img/productos/20261210-174836-re8-2.jpg",
+        "img/productos/20261210-174847-yww-1.jpg",
+        "img/productos/20261210-174847-yww-1.jpg"
+      ],
+      "colores": [
+        "NEGRO"
+      ],
+      "categoria": "Poleras",
+      "disponible": true,
+      "etiqueta": "Nuevo",
+      "fotoMedidas": "img/productos/20261210-174648-5l9-medidas-polera.jpg",
+      "medidasTallas": [
+        {
+          "talla": "XL",
+          "foto": "img/productos/20261210-174745-7ba-medidas-polera.jpg"
+        }
+      ],
+      "tallas": [
+        "L",
+        "XL"
+      ]
+    },
+    {
+      "perchero": false,
+      "precio": 44000,
       "nombre": "OFF WHITE",
       "vitrina": false,
       "descripcion": ">100% algodón\n>cuello redondo\n>logo serigrafia al tacto adelante y atrás\n>lavar a mano",
