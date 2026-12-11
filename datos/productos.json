@@ -1,9 +1,35 @@
 {
   "productos": [
     {
+      "perchero": true,
+      "fotoPerchero": "img/productos/20261211-183850-ta9-1.png",
+      "fotoPercheroLado": "img/productos/20261211-183843-tr9-3.png",
+      "fotoPercheroEspalda": "img/productos/20261211-183856-s0d-2.png",
+      "precio": 52000,
+      "nombre": "LOUIS VUITTON",
+      "vitrina": false,
+      "fotos": [
+        "img/productos/20261211-184105-fll-1.jpg",
+        "img/productos/20261211-184109-9l8-2.jpg",
+        "img/productos/20261211-184113-03i-3.jpg"
+      ],
+      "colores": [
+        "NEGRO"
+      ],
+      "categoria": "Poleras",
       "disponible": true,
-      "perchero": false,
-      "vitrina": false
+      "etiqueta": "Nuevo",
+      "fotoMedidas": "img/productos/20261211-184001-g15-medidas-polera.jpg",
+      "medidasTallas": [
+        {
+          "talla": "L",
+          "foto": "img/productos/20261211-184030-y87-medidas-polera.jpg"
+        }
+      ],
+      "tallas": [
+        "M",
+        "L"
+      ]
     },
     {
       "perchero": false,
