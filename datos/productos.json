@@ -1,6 +1,28 @@
 {
   "productos": [
     {
+      "perchero": false,
+      "precio": 44000,
+      "nombre": "CORTEIZ",
+      "vitrina": false,
+      "descripcion": ">100% algodón\n>cuello redondo\n>logo serigrafia al tacto adelante y atrás\n>lavar a mano",
+      "fotos": [
+        "img/productos/20261211-203137-brd-2.jpg",
+        "img/productos/20261211-203143-6o6-1.jpg",
+        "img/productos/20261211-203147-oel-3.jpg"
+      ],
+      "colores": [
+        "ROSADO"
+      ],
+      "categoria": "Poleras",
+      "disponible": true,
+      "etiqueta": "Nuevo",
+      "fotoMedidas": "img/productos/20261211-203111-xk0-medidas-polera.jpg",
+      "tallas": [
+        "M"
+      ]
+    },
+    {
       "perchero": true,
       "fotoPerchero": "img/productos/20261211-183850-ta9-1.png",
       "fotoPercheroLado": "img/productos/20261211-183843-tr9-3.png",
