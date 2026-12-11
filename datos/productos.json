@@ -1,6 +1,11 @@
 {
   "productos": [
     {
+      "disponible": true,
+      "perchero": false,
+      "vitrina": false
+    },
+    {
       "perchero": false,
       "precio": 44000,
       "nombre": "GODSPEED",
