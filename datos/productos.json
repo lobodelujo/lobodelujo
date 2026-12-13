@@ -2,6 +2,24 @@
   "productos": [
     {
       "perchero": false,
+      "precio": 15000,
+      "fotoVitrina": "img/productos/20261213-004602-0fz-cenicero-chrome-vitrina-2.png",
+      "nombre": "CHROME HEARTS",
+      "vitrina": true,
+      "descripcion": ">cenicero en acero inoxidable\n>logos de la marca metálicos\n>medidas 12 cm de diámetro x 4 cm de profundidad",
+      "fotos": [
+        "img/productos/20261213-004652-q2b-1.jpg",
+        "img/productos/20261213-004658-ypb-2.jpg"
+      ],
+      "colores": [
+        "NEGRO"
+      ],
+      "categoria": "Accesorios",
+      "disponible": true,
+      "etiqueta": "Nuevo"
+    },
+    {
+      "perchero": false,
       "precio": 44000,
       "nombre": "CORTEIZ",
       "vitrina": false,
