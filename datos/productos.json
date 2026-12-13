@@ -200,29 +200,6 @@
         }
       ],
       "tallas": [
-        "L",
-        "XL"
-      ]
-    },
-    {
-      "perchero": false,
-      "precio": 44000,
-      "nombre": "LOUIS VUITTON",
-      "vitrina": false,
-      "descripcion": ">100% algodón\n>cuello redondo\n>logo cocido sobre la prenda adelante\n>bordado\n>lavar a mano",
-      "precioAntes": 0,
-      "fotos": [
-        "img/productos/20261205-005427-6mc-1.jpg",
-        "img/productos/20261205-005434-uld-3.jpg",
-        "img/productos/20261205-005438-zc4-2.jpg"
-      ],
-      "colores": [
-        "NEGRO"
-      ],
-      "categoria": "Poleras",
-      "disponible": true,
-      "fotoMedidas": "img/productos/20261205-005354-4zu-medidas-polera.jpg",
-      "tallas": [
         "L"
       ]
     },
@@ -626,28 +603,6 @@
     {
       "perchero": false,
       "precio": 44000,
-      "nombre": "ESSENTIALS",
-      "vitrina": false,
-      "descripcion": ">100% algodón\n>cuello redondo\n>logo en serigrafia adelante y atrás\n>lavar a mano",
-      "fotos": [
-        "img/productos/20261113-184213-14a-4.jpg",
-        "img/productos/20261113-184220-1em-1.jpg",
-        "img/productos/20261113-184227-zwv-3.jpg",
-        "img/productos/20261113-184233-stl-2.jpg"
-      ],
-      "colores": [
-        "BLANCO"
-      ],
-      "categoria": "Poleras",
-      "disponible": true,
-      "fotoMedidas": "img/productos/20261113-184147-yrd-medidas-polera.jpg",
-      "tallas": [
-        "XL"
-      ]
-    },
-    {
-      "perchero": false,
-      "precio": 44000,
       "nombre": "ROUGH PLAY",
       "vitrina": false,
       "descripcion": ">100% algodón\n>cuello redondo\n>logo en serigrafia adelante y atrás\n>detalles con brillos\n>lavar a mano",
@@ -953,28 +908,6 @@
       "categoria": "Poleras",
       "disponible": true,
       "fotoMedidas": "img/productos/20261112-185049-ryf-medidas-polera.jpg",
-      "tallas": [
-        "L"
-      ]
-    },
-    {
-      "perchero": false,
-      "precio": 40000,
-      "nombre": "CHROME HEARTS",
-      "vitrina": false,
-      "descripcion": ">100% algodón\n>cuello redondo\n>logo serigrafia al tacto\n>lavar a mano",
-      "fotos": [
-        "img/productos/20261109-222744-s8f-4.jpg",
-        "img/productos/20261109-222740-8nq-1.jpg",
-        "img/productos/20261109-222737-v1h-2.jpg",
-        "img/productos/20261109-222748-0k2-3.jpg"
-      ],
-      "colores": [
-        "BLANCO"
-      ],
-      "categoria": "Poleras",
-      "disponible": true,
-      "fotoMedidas": "img/productos/20261112-185300-4fq-medidas-polera.jpg",
       "tallas": [
         "L"
       ]
