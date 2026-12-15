@@ -975,30 +975,6 @@
     {
       "perchero": false,
       "precio": 44000,
-      "nombre": "BALENCIAGA",
-      "vitrina": false,
-      "descripcion": ">100% algodón\n>cuello redondo\n>logo bordado\n>lavar a mano",
-      "precioAntes": "",
-      "fotos": [
-        "img/productos/20261109-221449-okc-1.jpg",
-        "img/productos/20261109-221454-0xe-2.jpg",
-        "img/productos/20261109-221457-gnm-3.jpg",
-        "img/productos/20261109-221501-xbs-4.jpg"
-      ],
-      "colores": [
-        "blanco"
-      ],
-      "categoria": "Poleras",
-      "disponible": true,
-      "etiqueta": "",
-      "fotoMedidas": "img/productos/20261112-185716-461-medidas-polera.jpg",
-      "tallas": [
-        "L"
-      ]
-    },
-    {
-      "perchero": false,
-      "precio": 44000,
       "nombre": "PALM ANGELS",
       "vitrina": false,
       "descripcion": ">100% algodón\n>cuello redondo\n>logo en serigrafia al tacto adelante y atrás\n>lavar a mano",
