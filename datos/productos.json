@@ -166,7 +166,8 @@
       "fotoMedidas": "img/productos/20261205-012901-wo2-medidas-polera.jpg",
       "tallas": [
         "L"
-      ]
+      ],
+      "etiqueta": "Nuevo"
     },
     {
       "perchero": false,
@@ -235,7 +236,6 @@
       ],
       "categoria": "Poleras",
       "disponible": true,
-      "etiqueta": "Nuevo",
       "fotoMedidas": "img/productos/20261205-003628-ohw-medidas-polera.jpg",
       "tallas": [
         "XL"
@@ -261,7 +261,6 @@
       ],
       "categoria": "Poleras",
       "disponible": true,
-      "etiqueta": "Nuevo",
       "fotoMedidas": "img/productos/20261205-001448-i8b-medidas-polera.jpg",
       "medidasTallas": [
         {
@@ -290,7 +289,6 @@
       ],
       "categoria": "Poleras",
       "disponible": true,
-      "etiqueta": "Nuevo",
       "fotoMedidas": "img/productos/20261128-201708-o0w-medidas-polera.jpg",
       "tallas": [
         "L"
@@ -312,7 +310,6 @@
       ],
       "categoria": "Poleras",
       "disponible": true,
-      "etiqueta": "Nuevo",
       "fotoMedidas": "img/productos/20261128-201353-64i-medidas-polera.jpg",
       "medidasTallas": [
         {
@@ -480,7 +477,6 @@
       ],
       "categoria": "Accesorios",
       "disponible": true,
-      "etiqueta": "Nuevo",
       "tallas": [
         "Única"
       ]
@@ -504,7 +500,6 @@
       ],
       "categoria": "Poleras",
       "disponible": true,
-      "etiqueta": "Nuevo",
       "fotoMedidas": "img/productos/20261114-181405-47x-medidas-polera.jpg",
       "medidasTallas": [],
       "tallas": [
@@ -528,7 +523,6 @@
       ],
       "categoria": "Poleras",
       "disponible": true,
-      "etiqueta": "Nuevo",
       "fotoMedidas": "img/productos/20261113-191905-z23-medidas-polera.jpg",
       "tallas": [
         "XL"
@@ -793,7 +787,6 @@
       ],
       "categoria": "Gorras",
       "disponible": true,
-      "etiqueta": "Nuevo",
       "tallas": [
         "Única"
       ]
@@ -857,7 +850,6 @@
       ],
       "categoria": "Accesorios",
       "disponible": true,
-      "etiqueta": "Nuevo",
       "tallas": [
         "Única"
       ]
@@ -1085,7 +1077,6 @@
       ],
       "categoria": "Polerones",
       "disponible": true,
-      "etiqueta": "Nuevo",
       "tallas": [
         "L",
         "XL"
