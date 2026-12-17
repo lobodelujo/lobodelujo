@@ -626,11 +626,14 @@ function tarjetaChica(p) {
   </a>`;
 }
 
-// Recién llegados: primero los que tienen etiqueta "Nuevo" y se completa con los últimos agregados
-// (los primeros del panel), para que la fila de 3 siempre se llene y se pueda deslizar
+// Recién llegados: SOLO las prendas con etiqueta "Nuevo" (la tienda decide cuáles en el panel).
+// Si hay menos de 3 con "Nuevo", se completa con los últimos agregados (los primeros del panel)
+// para que la fila de 3 siempre se llene y se pueda deslizar
+const RECIEN_MIN = 3;
 function recienLlegados() {
   const disponibles = PRODUCTOS.filter((p) => p.disponible);
   const nuevos = disponibles.filter((p) => p.etiqueta === "Nuevo");
+  if (nuevos.length >= RECIEN_MIN) return nuevos.slice(0, 12);
   return [...nuevos, ...disponibles.filter((p) => p.etiqueta !== "Nuevo")].slice(0, 12);
 }
 
