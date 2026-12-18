@@ -167,6 +167,8 @@ const CON_TALLA = ["Poleras", "Polerones", "Shorts", "Pantalones"];
           fotos: lista(p.fotos),
         };
       });
+    // Las agotadas van al final (el resto queda en el orden del panel)
+    window.PRODUCTOS.sort((a, b) => b.disponible - a.disponible);
     aplicarDescuentos();
   } catch (e) {
     console.error(e);

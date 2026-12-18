@@ -1131,7 +1131,7 @@ function pintarDetalle() {
         <button class="compartir" data-accion="compartir">Copiar link de este producto</button>
       </div>` : `
       <div class="acciones">
-        <button class="btn btn-borde" data-wa="${esc(`Hola ${TIENDA.nombre} 🐺 ¿Cuándo vuelve a llegar "${p.nombre}"?`)}">Avísame cuando llegue</button>
+        <button class="btn btn-oro" data-accion="parecidas">Ver prendas parecidas</button>
       </div>`}`;
 }
 
@@ -1153,6 +1153,16 @@ $("#detalle").addEventListener("click", async (e) => {
   const a = e.target.closest("[data-accion]");
   if (!a) return;
   const accion = a.dataset.accion;
+
+  // Prenda agotada: lleva a las demás de su categoría (las disponibles salen primero)
+  if (accion === "parecidas") {
+    const cat = actual.categoria;
+    cerrarProducto();
+    texto = $("#buscar").value = "";
+    verCategoria(cat);
+    window.scrollTo({ top: $("#catalogo").getBoundingClientRect().top + scrollY - $(".barra").offsetHeight, behavior: "smooth" });
+    return;
+  }
 
   if (accion === "compartir") {
     const url = linkProducto(actual);
