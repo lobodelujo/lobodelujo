@@ -109,6 +109,9 @@ function aplicarDescuentos() {
   }
 }
 
+// Categorías que siempre llevan talla: sin ninguna talla marcada, la prenda sale AGOTADA
+const CON_TALLA = ["Poleras", "Polerones", "Shorts", "Pantalones"];
+
 (async () => {
   try {
     const leer = (url) => fetch(url, { cache: "no-store" }).then((r) => {
@@ -143,7 +146,9 @@ function aplicarDescuentos() {
           precio: Number(p.precio) || 0,
           precioAntes: Number(p.precioAntes) > 0 ? Number(p.precioAntes) : null,
           etiqueta: p.etiqueta || "",
-          disponible: p.disponible !== false,
+          // Agotado: se apagó «¿Hay stock?» o ya no queda ninguna talla marcada. Los accesorios y gorras
+          // pueden no llevar talla, así que a esos solo los agota el interruptor
+          disponible: p.disponible !== false && (lista(p.tallas).length > 0 || !CON_TALLA.includes(p.categoria)),
           perchero: p.perchero === true,
           fotoPercheroLado: p.fotoPercheroLado || "",
           fotoPerchero: p.fotoPerchero || "",

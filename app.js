@@ -67,7 +67,7 @@ let filtroTalla = null;
 let texto = "";
 let bolsa = [];
 try { bolsa = JSON.parse(localStorage.getItem("lobo-bolsa")) || []; } catch { bolsa = []; }
-bolsa = bolsa.filter((i) => buscarProducto(i.id)).map((i) => ({ ...i, id: buscarProducto(i.id).id }));
+bolsa = bolsa.filter((i) => buscarProducto(i.id)?.disponible).map((i) => ({ ...i, id: buscarProducto(i.id).id }));
 const guardarBolsa = () => { try { localStorage.setItem("lobo-bolsa", JSON.stringify(bolsa)); } catch {} };
 
 // ---------- Favoritos ----------
@@ -593,7 +593,7 @@ const NUEVOS_MAX = 12;
 const conNuevo = new Set(PRODUCTOS.filter((p) => p.etiqueta === "Nuevo").slice(0, NUEVOS_MAX).map((p) => p.id));
 
 function badge(p) {
-  if (!p.disponible) return `<span class="badge gris">Agotado</span>`;
+  if (!p.disponible) return `<span class="neon-agotado" role="img" aria-label="Agotado"></span>`;
   if (p.descuento) return `<span class="badge rojo">-${p.descuento.porcentaje}%</span>`;
   if (!p.etiqueta || (p.etiqueta === "Nuevo" && !conNuevo.has(p.id))) return "";
   const clase = p.etiqueta === "Oferta" ? "rojo" : "";
@@ -1030,6 +1030,7 @@ function abrirProducto(id) {
   };
   pintarDetalle();
   pintarFoto();
+  $("#g-principal").classList.toggle("agotado", !p.disponible);
   $("#modal").hidden = false;
   document.body.classList.add("bloqueado");
 }
