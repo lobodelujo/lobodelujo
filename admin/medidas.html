@@ -135,6 +135,26 @@ const TIPOS = {
     detalles: ["M -40 26 C -40 -12 40 -12 40 26", "M -72 250 L 72 250 L 86 318 L -86 318 Z", "M -122 324 L 122 324", "M -192 304 L -158 320", "M 192 304 L 158 320"],
     flechas: { A: [[-122, 170], [122, 170], 0.5], B: [[62, 30], [62, 342], 0.62], C: [[129, 29], [213, 313], 0.5] },
   },
+  camisa: {
+    nombre: "Camisa",
+    medidas: { A: ["Ancho", "de axila a axila"], B: ["Largo", "desde el hombro hasta abajo"], C: ["Manga", "desde el hombro hasta el borde"] },
+    porDefecto: ["A", "B"],
+    tallas: ["XS", "S", "M", "L", "XL", "XXL", "3XL", "Única"],
+    tallasDefecto: ["S", "M", "L", "XL"],
+    // Cuerpo con faldón curvo y cuello de camisa (dos puntas que se juntan en el primer botón)
+    trazos: [
+      "M -42 0 L -112 18 L -196 84 L -160 144 L -118 120 L -118 344 C -118 372 -60 378 0 372 C 60 378 118 372 118 344 L 118 120 L 160 144 L 196 84 L 112 18 L 42 0 C 30 -16 -30 -16 -42 0 Z",
+      "M -42 0 L -56 52 L 0 46 Z",
+      "M 42 0 L 56 52 L 0 46 Z",
+    ],
+    detalles: [
+      "M -12 52 L -12 372", "M 12 52 L 12 372",
+      "M -4 96 a 4 4 0 1 0 8 0 a 4 4 0 1 0 -8 0", "M -4 166 a 4 4 0 1 0 8 0 a 4 4 0 1 0 -8 0",
+      "M -4 236 a 4 4 0 1 0 8 0 a 4 4 0 1 0 -8 0", "M -4 306 a 4 4 0 1 0 8 0 a 4 4 0 1 0 -8 0",
+      "M 185 75 L 149 135", "M -185 75 L -149 135",
+    ],
+    flechas: { A: [[-118, 160], [118, 160], 0.5], B: [[70, 8], [70, 374], 0.75], C: [[117, 12], [201, 78], 0.5, [26, -34]] },
+  },
   pantalon: {
     nombre: "Pantalón",
     medidas: { A: ["Cintura", "de lado a lado, sin estirar"], B: ["Largo", "por el costado, de arriba al ruedo"], C: ["Tiro", "de arriba a la entrepierna"] },
