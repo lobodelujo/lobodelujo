@@ -1,6 +1,32 @@
 {
   "productos": [
     {
+      "perchero": true,
+      "fotoPerchero": "img/productos/20261218-154148-7a3-1.jpg",
+      "fotoPercheroLado": "img/productos/20261218-154142-28e-3.jpg",
+      "fotoPercheroEspalda": "img/productos/20261218-154153-uu9-2.jpg",
+      "precio": 44000,
+      "nombre": "STUSSY",
+      "vitrina": false,
+      "descripcion": ">100% algodón\n>cuello redondo\n>logo serigrafia al tacto \n>lavar a mano",
+      "fotos": [
+        "img/productos/20261218-154351-xud-2.jpg",
+        "img/productos/20261218-154359-do9-4.jpg",
+        "img/productos/20261218-154402-ni8-1.jpg",
+        "img/productos/20261218-154407-ijr-3.jpg"
+      ],
+      "colores": [
+        "NEGRO / BEIGE"
+      ],
+      "categoria": "Poleras",
+      "disponible": true,
+      "etiqueta": "Nuevo",
+      "fotoMedidas": "img/productos/20261218-154306-15o-medidas-polera.jpg",
+      "tallas": [
+        "XL"
+      ]
+    },
+    {
       "perchero": false,
       "precio": 44000,
       "nombre": "CHROME HEARTS",
