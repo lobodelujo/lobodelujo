@@ -122,6 +122,26 @@ const TIPOS = {
     detalles: ["M -36 3 Q 0 31 36 3"],
     flechas: { A: [[-116, 150], [116, 150], 0.5], B: [[60, 8], [60, 360], 0.75], C: [[120, 3], [202, 65], 0.5, [26, -34]] },
   },
+  polo: {
+    nombre: "Polo",
+    medidas: { A: ["Ancho", "de axila a axila"], B: ["Largo", "desde el hombro hasta abajo"], C: ["Manga", "desde el hombro hasta el borde"] },
+    porDefecto: ["A", "B"],
+    tallas: ["XS", "S", "M", "L", "XL", "XXL", "3XL", "Única"],
+    tallasDefecto: ["S", "M", "L", "XL"],
+    // Polera con cuello polo (dos alas) y tapeta corta con 2 botones
+    trazos: [
+      "M -42 0 L -110 16 L -192 78 L -156 136 L -116 114 L -116 360 L 116 360 L 116 114 L 156 136 L 192 78 L 110 16 L 42 0 C 30 -14 -30 -14 -42 0 Z",
+      "M -42 0 L -54 44 L -12 40 Z",
+      "M 42 0 L 54 44 L 12 40 Z",
+    ],
+    detalles: [
+      "M -12 40 L -12 122 L 12 122 L 12 40",
+      "M -4 66 a 4 4 0 1 0 8 0 a 4 4 0 1 0 -8 0", "M -4 98 a 4 4 0 1 0 8 0 a 4 4 0 1 0 -8 0",
+      "M 182 71 L 147 130", "M -182 71 L -147 130",
+      "M -116 344 L 116 344",
+    ],
+    flechas: { A: [[-116, 150], [116, 150], 0.5], B: [[70, 7], [70, 360], 0.75], C: [[120, 3], [202, 65], 0.5, [26, -34]] },
+  },
   poleron: {
     nombre: "Polerón",
     medidas: { A: ["Ancho", "de axila a axila"], B: ["Largo", "desde el hombro hasta abajo"], C: ["Manga", "desde el hombro hasta el puño"] },
@@ -136,7 +156,7 @@ const TIPOS = {
     flechas: { A: [[-122, 170], [122, 170], 0.5], B: [[62, 30], [62, 342], 0.62], C: [[129, 29], [213, 313], 0.5] },
   },
   camisa: {
-    nombre: "Camisa",
+    nombre: "Camisa manga corta",
     medidas: { A: ["Ancho", "de axila a axila"], B: ["Largo", "desde el hombro hasta abajo"], C: ["Manga", "desde el hombro hasta el borde"] },
     porDefecto: ["A", "B"],
     tallas: ["XS", "S", "M", "L", "XL", "XXL", "3XL", "Única"],
@@ -154,6 +174,25 @@ const TIPOS = {
       "M 185 75 L 149 135", "M -185 75 L -149 135",
     ],
     flechas: { A: [[-118, 160], [118, 160], 0.5], B: [[70, 8], [70, 374], 0.75], C: [[117, 12], [201, 78], 0.5, [26, -34]] },
+  },
+  camisaLarga: {
+    nombre: "Camisa manga larga",
+    medidas: { A: ["Ancho", "de axila a axila"], B: ["Largo", "desde el hombro hasta abajo"], C: ["Manga", "desde el hombro hasta el puño"] },
+    porDefecto: ["A", "B", "C"],
+    tallas: ["XS", "S", "M", "L", "XL", "XXL", "3XL", "Única"],
+    tallasDefecto: ["S", "M", "L", "XL"],
+    trazos: [
+      "M -42 0 L -112 18 L -186 300 L -150 312 L -118 130 L -118 344 C -118 372 -60 378 0 372 C 60 378 118 372 118 344 L 118 130 L 150 312 L 186 300 L 112 18 L 42 0 C 30 -16 -30 -16 -42 0 Z",
+      "M -42 0 L -56 52 L 0 46 Z",
+      "M 42 0 L 56 52 L 0 46 Z",
+    ],
+    detalles: [
+      "M -12 52 L -12 372", "M 12 52 L 12 372",
+      "M -4 96 a 4 4 0 1 0 8 0 a 4 4 0 1 0 -8 0", "M -4 166 a 4 4 0 1 0 8 0 a 4 4 0 1 0 -8 0",
+      "M -4 236 a 4 4 0 1 0 8 0 a 4 4 0 1 0 -8 0", "M -4 306 a 4 4 0 1 0 8 0 a 4 4 0 1 0 -8 0",
+      "M 180 277 L 145 289", "M -180 277 L -145 289",
+    ],
+    flechas: { A: [[-118, 160], [118, 160], 0.5], B: [[70, 8], [70, 374], 0.62], C: [[121, 16], [195, 298], 0.5] },
   },
   pantalon: {
     nombre: "Pantalón",
