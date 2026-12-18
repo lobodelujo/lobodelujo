@@ -2,6 +2,35 @@
   "productos": [
     {
       "perchero": false,
+      "precio": 44000,
+      "nombre": "CHROME HEARTS",
+      "vitrina": false,
+      "descripcion": ">100% algodón\n>cuello redondo\n>logo alta densidad adelante y atrás\n>lavar a mano",
+      "fotos": [
+        "img/productos/20261218-132708-ta5-2.jpg",
+        "img/productos/20261218-132713-rso-1.jpg",
+        "img/productos/20261218-132717-nek-3.jpg"
+      ],
+      "colores": [
+        "NEGRO"
+      ],
+      "categoria": "Poleras",
+      "disponible": true,
+      "etiqueta": "Nuevo",
+      "fotoMedidas": "img/productos/20261218-132614-zn2-medidas-polera.jpg",
+      "medidasTallas": [
+        {
+          "talla": "XL",
+          "foto": "img/productos/20261218-132643-o86-medidas-polera.jpg"
+        }
+      ],
+      "tallas": [
+        "L",
+        "XL"
+      ]
+    },
+    {
+      "perchero": false,
       "precio": 15000,
       "fotoVitrina": "img/productos/20261213-004602-0fz-cenicero-chrome-vitrina-2.png",
       "nombre": "CHROME HEARTS",
@@ -163,11 +192,11 @@
       ],
       "categoria": "Poleras",
       "disponible": true,
+      "etiqueta": "Nuevo",
       "fotoMedidas": "img/productos/20261205-012901-wo2-medidas-polera.jpg",
       "tallas": [
         "L"
-      ],
-      "etiqueta": "Nuevo"
+      ]
     },
     {
       "perchero": false,
