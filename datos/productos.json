@@ -382,8 +382,7 @@
         }
       ],
       "tallas": [
-        "M",
-        "L"
+        "M"
       ]
     },
     {
@@ -547,7 +546,7 @@
         "NEGRO"
       ],
       "categoria": "Gorras",
-      "disponible": true,
+      "disponible": false,
       "tallas": [
         "Única"
       ]
@@ -802,10 +801,10 @@
       "vitrina": false,
       "descripcion": ">100% algodón\n>cuello redondo\n>logo bordado adelante y atrás\n>lavar a mano\n>placa metálica",
       "fotos": [
+        "img/productos/20261113-182433-n7v-2.jpg",
         "img/productos/20261113-182428-hsn-1.jpg",
         "img/productos/20261113-182441-f0w-4.jpg",
-        "img/productos/20261113-182437-cfq-3.jpg",
-        "img/productos/20261113-182433-n7v-2.jpg"
+        "img/productos/20261113-182437-cfq-3.jpg"
       ],
       "colores": [
         "BLANCO"
@@ -921,7 +920,7 @@
         "beige / azul"
       ],
       "categoria": "Gorras",
-      "disponible": true,
+      "disponible": false,
       "etiqueta": "",
       "tallas": [
         "Única"
@@ -942,7 +941,7 @@
         "NEGRO"
       ],
       "categoria": "Accesorios",
-      "disponible": true,
+      "disponible": false,
       "etiqueta": ""
     },
     {
@@ -1121,7 +1120,6 @@
       "disponible": true,
       "etiqueta": "",
       "tallas": [
-        "M",
         "L"
       ]
     },
@@ -1433,8 +1431,8 @@
       "nombre": "OFF WHITE",
       "descripcion": ">100% algodón\n>cuello redondo\n>serigrafia al tacto\n>lavar a mano",
       "fotos": [
-        "img/productos/20261024-192412-ye6-1.jpg",
         "img/productos/20261024-192421-5zu-2.jpg",
+        "img/productos/20261024-192412-ye6-1.jpg",
         "img/productos/20261024-192429-yqe-3.jpg",
         "img/productos/20261024-192436-wge-4.jpg"
       ],
@@ -1735,8 +1733,8 @@
       "nombre": "LOUIS VUITTON",
       "descripcion": ">100% algodón\n>cuello redondo\n>logo cocido sobre la prenda adelante y atrás\n>bordado\n>lavar a mano",
       "fotos": [
-        "img/productos/20261019-214820-mqa-1.jpg",
         "img/productos/20261019-214828-ced-2.jpg",
+        "img/productos/20261019-214820-mqa-1.jpg",
         "img/productos/20261019-214834-rk7-3.jpg",
         "img/productos/20261019-214842-fr4-4.jpg"
       ],
