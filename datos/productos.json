@@ -789,7 +789,7 @@
         "BEIGE"
       ],
       "categoria": "Poleras",
-      "disponible": true,
+      "disponible": false,
       "fotoMedidas": "img/productos/20261113-183138-ml4-medidas-polera.jpg",
       "tallas": [
         "XL"
