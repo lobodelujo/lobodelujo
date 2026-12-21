@@ -8,12 +8,11 @@
     "Pantalones",
     "Polerones"
   ],
-  "videoPortada": "img/productos/20261020-141033-3de-video-final-pc.mp4",
+  "videoPortada": "img/productos/20261221-143121-u9i-navidad-pc.mp4",
   "fichaInfo": "Envío $5.000 a todo Chile · Gratis en Antofagasta · Cambios por talla hasta 20 días",
-  "costoEnvio": 5000,
   "frase": "Presencia",
   "portadaImagenMovil": "img/portada-movil.jpg",
-  "videoPoster": "img/productos/20261026-205548-jpz-justin-dj-vertical-6.jpg",
+  "videoPoster": "img/productos/20261221-143143-2ja-img-5090.jpg",
   "preguntas": [
     {
       "pregunta": "¿Qué formas de pago aceptan?",
@@ -50,46 +49,6 @@
   ],
   "portadaBoton": "Ver colección",
   "nombre": "Lobo de Lujo",
-  "portadaImagen": "img/portada.jpg",
-  "whatsapp": [
-    {
-      "nombre": "Ventas 1",
-      "numero": "56937461895"
-    }
-  ],
-  "instagram": "https://www.instagram.com/lobo_de_lujo_/",
-  "envio": "Envíos a todo Chile desde Antofagasta",
-  "videoPortadaMovil": "img/productos/20261026-205412-xcj-video-catalogo-vertical-volumen-bajo.mp4",
-  "portadasCategorias": [
-    {
-      "foto": "img/productos/20261030-162100-d47-gemini-generated-image-coamhfcoamhfcoam.jpg",
-      "categoria": "Gorras",
-      "fotoMovil": "img/productos/20261030-162913-yay-gemini-generated-image-eydo3peydo3peydo.jpg"
-    },
-    {
-      "categoria": "Shorts",
-      "fotoMovil": "img/productos/20261030-184914-ydm-gemini-generated-image-xfdfwmxfdfwmxfdf.jpg",
-      "foto": "img/productos/20261030-184923-hxp-gemini-generated-image-w8thhdw8thhdw8th.jpg"
-    },
-    {
-      "categoria": "Pantalones",
-      "fotoMovil": "img/productos/20261030-191052-e74-gemini-generated-image-xg4x5yxg4x5yxg4x.jpg",
-      "foto": "img/productos/20261030-191338-vcz-gemini-generated-image-4miia84miia84mii.jpg"
-    },
-    {
-      "categoria": "Poleras",
-      "fotoMovil": "img/productos/20261110-172527-t73-gemini-generated-image-gk16rxgk16rxgk16.jpg",
-      "foto": "img/productos/20261110-172329-2nu-lobo-de-lujo-post-de-twitter.jpg"
-    },
-    {
-      "categoria": "Polerones",
-      "foto": "img/productos/20261114-155604-zef-watermarked-img-329057091757197798.webp",
-      "fotoMovil": "img/productos/20261114-155649-tyo-watermarked-img-10834801186892454257celu.webp"
-    }
-  ],
-  "portadaTitulo": "Disponible ya",
-  "portadaSubtitulo": "Nueva colección",
-  "fraseAbajo": "primero que todo",
   "descuentos": [
     {
       "nombre": "Black Friday",
@@ -135,5 +94,46 @@
         "PL-059"
       ]
     }
-  ]
+  ],
+  "portadaImagen": "img/portada.jpg",
+  "costoEnvio": 5000,
+  "whatsapp": [
+    {
+      "nombre": "Ventas 1",
+      "numero": "56937461895"
+    }
+  ],
+  "instagram": "https://www.instagram.com/lobo_de_lujo_/",
+  "envio": "Envíos a todo Chile desde Antofagasta",
+  "videoPortadaMovil": "img/productos/20261221-143133-1d7-navidad-celular.mp4",
+  "portadasCategorias": [
+    {
+      "foto": "img/productos/20261030-162100-d47-gemini-generated-image-coamhfcoamhfcoam.jpg",
+      "categoria": "Gorras",
+      "fotoMovil": "img/productos/20261030-162913-yay-gemini-generated-image-eydo3peydo3peydo.jpg"
+    },
+    {
+      "categoria": "Shorts",
+      "fotoMovil": "img/productos/20261030-184914-ydm-gemini-generated-image-xfdfwmxfdfwmxfdf.jpg",
+      "foto": "img/productos/20261030-184923-hxp-gemini-generated-image-w8thhdw8thhdw8th.jpg"
+    },
+    {
+      "categoria": "Pantalones",
+      "fotoMovil": "img/productos/20261030-191052-e74-gemini-generated-image-xg4x5yxg4x5yxg4x.jpg",
+      "foto": "img/productos/20261030-191338-vcz-gemini-generated-image-4miia84miia84mii.jpg"
+    },
+    {
+      "categoria": "Poleras",
+      "fotoMovil": "img/productos/20261110-172527-t73-gemini-generated-image-gk16rxgk16rxgk16.jpg",
+      "foto": "img/productos/20261110-172329-2nu-lobo-de-lujo-post-de-twitter.jpg"
+    },
+    {
+      "categoria": "Polerones",
+      "foto": "img/productos/20261114-155604-zef-watermarked-img-329057091757197798.webp",
+      "fotoMovil": "img/productos/20261114-155649-tyo-watermarked-img-10834801186892454257celu.webp"
+    }
+  ],
+  "portadaTitulo": "Disponible ya",
+  "portadaSubtitulo": "Nueva colección",
+  "fraseAbajo": "primero que todo"
 }
