@@ -3,6 +3,35 @@
     {
       "perchero": false,
       "precio": 44000,
+      "nombre": "CHROME HEARTS",
+      "vitrina": false,
+      "descripcion": ">100% algodón\n>cuello redondo\n>logo serigrafia al tacto \n>lavar a mano",
+      "fotos": [
+        "img/productos/20261221-200049-bpl-2.jpg",
+        "img/productos/20261221-200254-h2x-1.jpg",
+        "img/productos/20261221-200259-eyz-3.jpg"
+      ],
+      "colores": [
+        "BLANCO"
+      ],
+      "categoria": "Poleras",
+      "disponible": true,
+      "etiqueta": "Nuevo",
+      "fotoMedidas": "img/productos/20261221-200110-rps-medidas-polera.jpg",
+      "medidasTallas": [
+        {
+          "talla": "XL",
+          "foto": "img/productos/20261221-200154-g7c-medidas-polera.jpg"
+        }
+      ],
+      "tallas": [
+        "M",
+        "XL"
+      ]
+    },
+    {
+      "perchero": false,
+      "precio": 44000,
       "nombre": "JORDAN X OFF WHITE",
       "vitrina": false,
       "descripcion": ">100% algodón\n>cuello redondo\n>logo bordado y alta densidad \n>lavar a mano",
@@ -528,26 +557,6 @@
       "fotoMedidas": "img/productos/20261116-204128-ngb-medidas-polera.jpg",
       "tallas": [
         "L"
-      ]
-    },
-    {
-      "perchero": false,
-      "precio": 27000,
-      "nombre": "GUCCI",
-      "vitrina": false,
-      "descripcion": ">algodón 100%\n>visera curva\n>logo grabado en todo el gorro\n>ajustable",
-      "fotos": [
-        "img/productos/20261116-155040-fwy-1.jpg",
-        "img/productos/20261116-155053-k9b-3.jpg",
-        "img/productos/20261116-155409-tqz-2.jpg"
-      ],
-      "colores": [
-        "NEGRO"
-      ],
-      "categoria": "Gorras",
-      "disponible": false,
-      "tallas": [
-        "Única"
       ]
     },
     {
