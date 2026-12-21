@@ -741,7 +741,7 @@
         "BEIGE"
       ],
       "categoria": "Poleras",
-      "disponible": true,
+      "disponible": false,
       "fotoMedidas": "img/productos/20261113-191905-z23-medidas-polera.jpg",
       "tallas": [
         "XL"
@@ -823,7 +823,7 @@
         "BEIGE"
       ],
       "categoria": "Poleras",
-      "disponible": true,
+      "disponible": false,
       "fotoMedidas": "img/productos/20261113-184751-ogb-medidas-polera.jpg",
       "tallas": [
         "XL"
