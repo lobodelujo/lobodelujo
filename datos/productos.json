@@ -2,6 +2,35 @@
   "productos": [
     {
       "perchero": false,
+      "precio": 46000,
+      "nombre": "VALLEY DREAMS",
+      "vitrina": false,
+      "descripcion": ">100% algodón\n>cuello redondo\n>logo serigrafia al tacto \n>lavar a mano",
+      "fotos": [
+        "img/productos/20261221-205156-ldu-1.jpg",
+        "img/productos/20261221-205200-asm-3.jpg",
+        "img/productos/20261221-205204-9b2-2.jpg"
+      ],
+      "colores": [
+        "NEGRO AGRISADO"
+      ],
+      "categoria": "Poleras",
+      "disponible": true,
+      "etiqueta": "Nuevo",
+      "fotoMedidas": "img/productos/20261221-205108-xrx-medidas-polera.jpg",
+      "medidasTallas": [
+        {
+          "talla": "L",
+          "foto": "img/productos/20261221-205024-sg5-medidas-polera.jpg"
+        }
+      ],
+      "tallas": [
+        "M",
+        "L"
+      ]
+    },
+    {
+      "perchero": false,
       "precio": 44000,
       "nombre": "VETEMENS",
       "vitrina": false,
