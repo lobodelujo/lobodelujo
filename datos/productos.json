@@ -1,6 +1,31 @@
 {
   "productos": [
     {
+      "perchero": true,
+      "fotoPerchero": "img/productos/20261221-235226-tii-1.jpg",
+      "fotoPercheroLado": "img/productos/20261221-235212-4d2-3.jpg",
+      "fotoPercheroEspalda": "img/productos/20261221-235235-g0h-2.jpg",
+      "precio": 44000,
+      "nombre": "SAINT MICHAEL",
+      "vitrina": false,
+      "descripcion": ">100% algodón\n>cuello redondo\n>logo serigrafia al tacto\n>desgastes y degradados en la tela\n>lavar a mano",
+      "fotos": [
+        "img/productos/20261221-235628-bj2-2.jpg",
+        "img/productos/20261221-235659-8oz-1.jpg",
+        "img/productos/20261221-235711-xtj-3.jpg"
+      ],
+      "colores": [
+        "ROSADO"
+      ],
+      "categoria": "Poleras",
+      "disponible": true,
+      "etiqueta": "Nuevo",
+      "fotoMedidas": "img/productos/20261221-235537-hkp-medidas-polera.jpg",
+      "tallas": [
+        "XL"
+      ]
+    },
+    {
       "perchero": false,
       "precio": 44000,
       "nombre": "OFF WHITE",
