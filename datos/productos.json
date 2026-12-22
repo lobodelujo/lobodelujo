@@ -1,6 +1,28 @@
 {
   "productos": [
     {
+      "perchero": false,
+      "precio": 44000,
+      "nombre": "SUPREME",
+      "vitrina": false,
+      "descripcion": ">100% algodón\n>cuello redondo\n>logo serigrafia al tacto \n>logo con brillos\n>lavar a mano",
+      "fotos": [
+        "img/productos/20261222-012413-76u-2.jpg",
+        "img/productos/20261222-012419-4n3-3.jpg",
+        "img/productos/20261222-012422-3ed-1.jpg"
+      ],
+      "colores": [
+        "BLANCO"
+      ],
+      "categoria": "Poleras",
+      "disponible": true,
+      "etiqueta": "Nuevo",
+      "fotoMedidas": "img/productos/20261222-012336-iki-medidas-polera.jpg",
+      "tallas": [
+        "M"
+      ]
+    },
+    {
       "perchero": true,
       "fotoPerchero": "img/productos/20261222-011743-a39-1.png",
       "fotoPercheroLado": "img/productos/20261222-011731-t4g-3.png",
