@@ -177,6 +177,11 @@
       object-fit: cover; vertical-align: middle; background: #e8e6e1; }
     .lobo-cod { display: inline-block; margin-right: 10px; padding: 3px 8px; border-radius: 6px; background: #0b0b0c; color: #fad02c;
       font: 700 12px system-ui, sans-serif; letter-spacing: 1px; vertical-align: middle; }
+    /* Prenda agotada en la web: cartel grande amarillo neón al lado, y la foto apagada */
+    .lobo-agotado { display: inline-block; margin-left: 14px; padding: 6px 14px; border: 2px solid #fad02c; border-radius: 8px;
+      background: #0b0b0c; color: #fad02c; font: 900 18px system-ui, sans-serif; letter-spacing: 3px; vertical-align: middle;
+      text-shadow: 0 0 6px rgba(250, 208, 44, .8); box-shadow: 0 0 10px rgba(250, 208, 44, .45); white-space: nowrap; }
+    .lobo-mini.lobo-mini-agotada { filter: grayscale(1); opacity: .5; }
   </style>
   <script>
     (function () {
@@ -205,7 +210,17 @@
             mini.alt = "";
             mini.loading = "lazy";
             // Foto recién subida que todavía no está publicada en la web: queda el cuadrito gris
-            mini.onerror = function () { this.removeAttribute("src"); this.style.width = ""; };
+            // y se vuelve a intentar cada 15 s (hasta 15 min), así aparece sola cuando la web termina de publicar
+            mini.onerror = function () {
+              var img = this, base = img.dataset.base, n = +(img.dataset.intentos || 0);
+              img.removeAttribute("src");
+              img.style.width = "";
+              if (!base || n >= 60) return;
+              img.dataset.intentos = n + 1;
+              setTimeout(function () {
+                if (img.dataset.base === base && !img.getAttribute("src")) img.src = base + "?r=" + Date.now();
+              }, 15000);
+            };
             // Las fotos horizontales (portadas de categoría) se ven anchas, sin recortarlas
             mini.onload = function () {
               var r = this.naturalWidth / this.naturalHeight;
@@ -213,6 +228,7 @@
             };
             n.parentNode.insertBefore(mini, n);
           }
+          if (mini.dataset.base !== src) { mini.dataset.base = src; mini.dataset.intentos = 0; }
           if (mini.getAttribute("src") !== src) {
             if (src) mini.src = src;
             else mini.removeAttribute("src");
@@ -221,6 +237,7 @@
           mini.dataset.fotos = (m[1].match(/[^"\[\],\s]+\.(?:jpe?g|png|webp|gif)/gi) || []).join("|");
         });
         ponerCodigos();
+        ponerAgotados();
       };
       // Código de cada prenda al lado de su foto. datos/codigos.json lo escribe el robot de GitHub
       // (.github/codigos.cjs) 1 o 2 minutos después de publicar; se vuelve a leer cada minuto.
@@ -245,8 +262,57 @@
           if (et.textContent !== cod + " ") et.textContent = cod + " ";
         });
       };
+      // AGOTADO al lado de cada prenda que en la web sale agotada (misma regla que cargar.js):
+      // se apagó «¿Hay stock?» o es ropa con talla y ya no le queda ninguna. Se lee la web publicada,
+      // así que el cartel aparece/desaparece 1 o 2 minutos después de publicar el cambio.
+      var CON_TALLA = ["Poleras", "Polerones", "Shorts", "Pantalones"];
+      var agotadas = {};
+      var leerAgotadas = function () {
+        fetch("/datos/productos.json?t=" + Date.now(), { cache: "no-store" })
+          .then(function (r) { return r.ok ? r.json() : null; })
+          .then(function (d) {
+            if (!d || !d.productos) return;
+            var mapa = {};
+            d.productos.forEach(function (p) {
+              var tallas = Array.isArray(p.tallas) ? p.tallas.filter(Boolean) : [];
+              var agotada = p.disponible === false || (tallas.length === 0 && CON_TALLA.indexOf(p.categoria) >= 0);
+              (p.fotos || []).forEach(function (f) {
+                var ruta = typeof f === "string" ? f : f && (f.foto || f.src);
+                if (ruta) mapa[ruta.replace(/^\//, "")] = agotada;
+              });
+            });
+            agotadas = mapa;
+            ponerAgotados();
+          })
+          .catch(function () {});
+      };
+      var ponerAgotados = function () {
+        Array.prototype.forEach.call(document.querySelectorAll("img.lobo-mini[data-fotos]"), function (mini) {
+          var agotada = false;
+          mini.dataset.fotos.split("|").some(function (f) {
+            var k = f.replace(/^\//, "");
+            if (k in agotadas) { agotada = agotadas[k]; return true; }
+            return false;
+          });
+          var fila = mini.parentNode;
+          var cartel = fila && fila.querySelector(":scope > .lobo-agotado");
+          mini.classList.toggle("lobo-mini-agotada", agotada);
+          if (!agotada) { if (cartel) fila.removeChild(cartel); return; }
+          if (!cartel) {
+            cartel = document.createElement("span");
+            cartel.className = "lobo-agotado";
+            cartel.textContent = "AGOTADO";
+            cartel.title = "En la web esta prenda sale AGOTADA (sin tallas o con «¿Hay stock?» apagado)";
+            fila.appendChild(cartel);
+          } else if (cartel !== fila.lastChild) {
+            fila.appendChild(cartel);
+          }
+        });
+      };
       leerCodigos();
+      leerAgotadas();
       setInterval(leerCodigos, 60000);
+      setInterval(leerAgotadas, 60000);
       var pendiente = false;
       new MutationObserver(function () {
         if (pendiente) return;
