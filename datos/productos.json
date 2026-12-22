@@ -2,6 +2,35 @@
   "productos": [
     {
       "perchero": false,
+      "precio": 44000,
+      "nombre": "OFF WHITE",
+      "vitrina": false,
+      "descripcion": ">100% algodón\n>cuello redondo\n>logo serigrafia al tacto \n>lavar a mano",
+      "fotos": [
+        "img/productos/20261222-005518-sgb-2.jpg",
+        "img/productos/20261222-005527-9pc-3.jpg",
+        "img/productos/20261222-005522-l3k-1.jpg"
+      ],
+      "colores": [
+        "NEGRO"
+      ],
+      "categoria": "Poleras",
+      "disponible": true,
+      "etiqueta": "Nuevo",
+      "fotoMedidas": "img/productos/20261222-005421-41n-medidas-polera.jpg",
+      "medidasTallas": [
+        {
+          "talla": "XL",
+          "foto": "img/productos/20261222-005457-9ny-medidas-polera.jpg"
+        }
+      ],
+      "tallas": [
+        "L",
+        "XL"
+      ]
+    },
+    {
+      "perchero": false,
       "precio": 46000,
       "nombre": "DUAA",
       "vitrina": false,
