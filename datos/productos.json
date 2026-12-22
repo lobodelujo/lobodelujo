@@ -1,6 +1,28 @@
 {
   "productos": [
     {
+      "perchero": false,
+      "precio": 44000,
+      "nombre": "GALLERY DEPT",
+      "vitrina": false,
+      "descripcion": ">100% algodón\n>cuello redondo\n>logo serigrafia al tacto \n>lavar a mano",
+      "fotos": [
+        "img/productos/20261221-233902-8bf-2.jpg",
+        "img/productos/20261221-233906-5m5-1.jpg",
+        "img/productos/20261221-233910-yi7-3.jpg"
+      ],
+      "colores": [
+        "BLANCO"
+      ],
+      "categoria": "Poleras",
+      "disponible": true,
+      "etiqueta": "Nuevo",
+      "fotoMedidas": "img/productos/20261221-233834-cot-medidas-polera.jpg",
+      "tallas": [
+        "L"
+      ]
+    },
+    {
       "perchero": true,
       "fotoPerchero": "img/productos/20261221-232935-nlr-1.jpg",
       "fotoPercheroLado": "img/productos/20261221-232902-qdj-3.jpg",
