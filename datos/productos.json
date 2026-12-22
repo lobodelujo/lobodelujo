@@ -173,7 +173,6 @@
       ],
       "categoria": "Poleras",
       "disponible": true,
-      "etiqueta": "Nuevo",
       "fotoMedidas": "img/productos/20261219-215037-hft-medidas-polera.jpg",
       "medidasTallas": [
         {
@@ -201,7 +200,6 @@
       ],
       "categoria": "Poleras",
       "disponible": true,
-      "etiqueta": "Nuevo",
       "fotoMedidas": "img/productos/20261219-172413-ghk-medidas-polera.jpg",
       "medidasTallas": [
         {
@@ -234,7 +232,6 @@
       ],
       "categoria": "Poleras",
       "disponible": true,
-      "etiqueta": "Nuevo",
       "fotoMedidas": "img/productos/20261218-154306-15o-medidas-polera.jpg",
       "tallas": [
         "XL"
@@ -256,7 +253,6 @@
       ],
       "categoria": "Poleras",
       "disponible": false,
-      "etiqueta": "Nuevo",
       "fotoMedidas": "img/productos/20261218-132614-zn2-medidas-polera.jpg",
       "medidasTallas": [
         {
@@ -284,8 +280,7 @@
         "NEGRO"
       ],
       "categoria": "Accesorios",
-      "disponible": true,
-      "etiqueta": "Nuevo"
+      "disponible": true
     },
     {
       "perchero": false,
@@ -303,7 +298,6 @@
       ],
       "categoria": "Poleras",
       "disponible": true,
-      "etiqueta": "Nuevo",
       "fotoMedidas": "img/productos/20261211-203111-xk0-medidas-polera.jpg",
       "tallas": [
         "M"
@@ -328,7 +322,6 @@
       ],
       "categoria": "Poleras",
       "disponible": true,
-      "etiqueta": "Nuevo",
       "fotoMedidas": "img/productos/20261211-184001-g15-medidas-polera.jpg",
       "medidasTallas": [
         {
@@ -356,7 +349,6 @@
       ],
       "categoria": "Poleras",
       "disponible": true,
-      "etiqueta": "Nuevo",
       "fotoMedidas": "img/productos/20261210-181638-mu1-medidas-polera.jpg",
       "tallas": [
         "L"
@@ -378,7 +370,6 @@
       ],
       "categoria": "Poleras",
       "disponible": true,
-      "etiqueta": "Nuevo",
       "fotoMedidas": "img/productos/20261210-174648-5l9-medidas-polera.jpg",
       "medidasTallas": [
         {
@@ -407,7 +398,6 @@
       ],
       "categoria": "Poleras",
       "disponible": true,
-      "etiqueta": "Nuevo",
       "fotoMedidas": "img/productos/20261205-202923-det-medidas-polera.jpg",
       "medidasTallas": [],
       "tallas": [
@@ -432,7 +422,6 @@
       ],
       "categoria": "Poleras",
       "disponible": true,
-      "etiqueta": "Nuevo",
       "fotoMedidas": "img/productos/20261205-012901-wo2-medidas-polera.jpg",
       "tallas": [
         "L"
