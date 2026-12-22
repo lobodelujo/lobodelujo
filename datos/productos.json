@@ -3,6 +3,34 @@
     {
       "perchero": false,
       "precio": 46000,
+      "nombre": "BURBERRY",
+      "vitrina": false,
+      "fotos": [
+        "img/productos/20261222-192746-uod-1.jpg",
+        "img/productos/20261222-192751-hqi-3.jpg",
+        "img/productos/20261222-192756-7aj-2.jpg"
+      ],
+      "colores": [
+        "ROSADO SALMON"
+      ],
+      "categoria": "Poleras",
+      "disponible": true,
+      "etiqueta": "Nuevo",
+      "fotoMedidas": "img/productos/20261222-192532-nnm-medidas-polera.jpg",
+      "medidasTallas": [
+        {
+          "talla": "XL",
+          "foto": "img/productos/20261222-192601-wtz-medidas-polera.jpg"
+        }
+      ],
+      "tallas": [
+        "L",
+        "XL"
+      ]
+    },
+    {
+      "perchero": false,
+      "precio": 46000,
       "nombre": "OFF WHITE",
       "vitrina": false,
       "descripcion": ">100% algodón\n>cuello redondo\n>logo serigrafia al tacto \n>lavar a mano",
