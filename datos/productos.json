@@ -1,6 +1,35 @@
 {
   "productos": [
     {
+      "perchero": false,
+      "precio": 44000,
+      "nombre": "SUPREME",
+      "vitrina": false,
+      "descripcion": ">100% algodón\n>cuello redondo\n>logo serigrafia al tacto \n>logo con brillos\n>lavar a mano",
+      "fotos": [
+        "img/productos/20261222-001349-7k5-2.jpg",
+        "img/productos/20261222-001354-n3o-3.jpg",
+        "img/productos/20261222-001357-wkw-1.jpg"
+      ],
+      "colores": [
+        "NEGRO"
+      ],
+      "categoria": "Poleras",
+      "disponible": true,
+      "etiqueta": "Nuevo",
+      "fotoMedidas": "img/productos/20261222-000755-4we-medidas-polera.jpg",
+      "medidasTallas": [
+        {
+          "talla": "L",
+          "foto": "img/productos/20261222-001313-sj7-medidas-polera.jpg"
+        }
+      ],
+      "tallas": [
+        "M",
+        "L"
+      ]
+    },
+    {
       "perchero": true,
       "fotoPerchero": "img/productos/20261221-235226-tii-1.jpg",
       "fotoPercheroLado": "img/productos/20261221-235212-4d2-3.jpg",
