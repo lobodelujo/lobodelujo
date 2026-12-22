@@ -3,6 +3,28 @@
     {
       "perchero": false,
       "precio": 46000,
+      "nombre": "OFF WHITE",
+      "vitrina": false,
+      "descripcion": ">100% algodón\n>cuello redondo\n>logo serigrafia al tacto \n>lavar a mano",
+      "fotos": [
+        "img/productos/20261222-014545-1j5-2.jpg",
+        "img/productos/20261222-014553-0l4-3.jpg",
+        "img/productos/20261222-014549-tpz-1.jpg"
+      ],
+      "colores": [
+        "BLANCO"
+      ],
+      "categoria": "Poleras",
+      "disponible": true,
+      "etiqueta": "Nuevo",
+      "fotoMedidas": "img/productos/20261222-014429-egj-medidas-polera.jpg",
+      "tallas": [
+        "XL"
+      ]
+    },
+    {
+      "perchero": false,
+      "precio": 46000,
       "nombre": "ELEMENTS",
       "vitrina": false,
       "descripcion": ">100% algodón\n>cuello redondo\n>logo serigrafia al tacto \n>lavar a mano",
