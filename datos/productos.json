@@ -3,6 +3,36 @@
     {
       "perchero": false,
       "precio": 44000,
+      "nombre": "OFF WHITE",
+      "vitrina": false,
+      "descripcion": ">100% algodón\n>cuello redondo\n>logo serigrafia al tacto \n>lavar a mano",
+      "precioAntes": "",
+      "fotos": [
+        "img/productos/20261222-003049-2ow-2.jpg",
+        "img/productos/20261222-003058-vzr-1.jpg",
+        "img/productos/20261222-003053-u1z-3.jpg"
+      ],
+      "colores": [
+        "NEGRO"
+      ],
+      "categoria": "Poleras",
+      "disponible": true,
+      "etiqueta": "Nuevo",
+      "fotoMedidas": "img/productos/20261222-002952-r08-medidas-polera.jpg",
+      "medidasTallas": [
+        {
+          "talla": "XL",
+          "foto": "img/productos/20261222-003023-6se-medidas-polera.jpg"
+        }
+      ],
+      "tallas": [
+        "L",
+        "XL"
+      ]
+    },
+    {
+      "perchero": false,
+      "precio": 44000,
       "nombre": "SUPREME",
       "vitrina": false,
       "descripcion": ">100% algodón\n>cuello redondo\n>logo serigrafia al tacto \n>logo con brillos\n>lavar a mano",
