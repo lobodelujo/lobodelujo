@@ -1763,8 +1763,15 @@
       "categoria": "Poleras",
       "disponible": true,
       "fotoMedidas": "img/productos/20261113-160732-jkr-medidas-polera.jpg",
+      "medidasTallas": [
+        {
+          "talla": "M",
+          "foto": "img/productos/20261222-003845-lnt-medidas-polera.jpg"
+        }
+      ],
       "tallas": [
-        "L"
+        "L",
+        "M"
       ]
     },
     {
