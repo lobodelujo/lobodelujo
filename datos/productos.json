@@ -1924,12 +1924,11 @@
         "crema"
       ],
       "categoria": "Poleras",
-      "disponible": false,
+      "disponible": true,
       "etiqueta": "",
       "fotoMedidas": "img/productos/20261113-171045-k0q-medidas-polera.jpg",
       "tallas": [
-        "S",
-        "M"
+        "S"
       ]
     },
     {
