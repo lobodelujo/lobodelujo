@@ -49,6 +49,8 @@ collections:
                 label: Etiqueta
                 widget: select
                 required: false
+                # Cada prenda que se agrega llega con "Nuevo" y sale en Recién llegados (se puede cambiar o borrar)
+                default: Nuevo
                 options: [Nuevo, Oferta, "Últimas unidades"]
               - { name: disponible, label: "¿Hay stock? (apágalo para mostrar AGOTADO)", widget: boolean, default: true }
               - { name: perchero, label: "🐺 Colgar en El Perchero de Lobo (solo salen las que marques)", widget: boolean, default: false, required: false }
