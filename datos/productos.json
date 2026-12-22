@@ -1,6 +1,31 @@
 {
   "productos": [
     {
+      "perchero": true,
+      "fotoPerchero": "img/productos/20261222-011743-a39-1.png",
+      "fotoPercheroLado": "img/productos/20261222-011731-t4g-3.png",
+      "fotoPercheroEspalda": "img/productos/20261222-011755-327-2.png",
+      "precio": 48000,
+      "nombre": "SATOSHI NAKAMOTO",
+      "vitrina": false,
+      "descripcion": ">100% algodón\n>cuello redondo\n>logo serigrafia al tacto \n>logo con pedrería\n>desgastes\n>lavar a mano",
+      "fotos": [
+        "img/productos/20261222-011919-sl6-1.jpg",
+        "img/productos/20261222-011929-g2x-3.jpg",
+        "img/productos/20261222-011946-dfd-2.jpg"
+      ],
+      "colores": [
+        "BEIGE"
+      ],
+      "categoria": "Poleras",
+      "disponible": true,
+      "etiqueta": "Nuevo",
+      "fotoMedidas": "img/productos/20261222-011838-37u-medidas-polera.jpg",
+      "tallas": [
+        "XL"
+      ]
+    },
+    {
       "perchero": false,
       "precio": 44000,
       "nombre": "OFF WHITE",
