@@ -3,23 +3,23 @@
     {
       "perchero": false,
       "precio": 44000,
-      "nombre": "SUPREME",
+      "nombre": "BALENCIAGA",
       "vitrina": false,
-      "descripcion": ">100% algodón\n>cuello redondo\n>logo serigrafia al tacto \n>logo con brillos\n>lavar a mano",
+      "descripcion": ">100% algodón\n>cuello redondo\n>logo serigrafia al tacto y alta densidad\n>lavar a mano",
       "fotos": [
-        "img/productos/20261222-012413-76u-2.jpg",
-        "img/productos/20261222-012419-4n3-3.jpg",
-        "img/productos/20261222-012422-3ed-1.jpg"
+        "img/productos/20261222-013640-wpd-1.jpg",
+        "img/productos/20261222-013649-syl-3.jpg",
+        "img/productos/20261222-013645-385-2.jpg"
       ],
       "colores": [
-        "BLANCO"
+        "GRIS"
       ],
       "categoria": "Poleras",
       "disponible": true,
       "etiqueta": "Nuevo",
-      "fotoMedidas": "img/productos/20261222-012336-iki-medidas-polera.jpg",
+      "fotoMedidas": "img/productos/20261222-013618-3le-medidas-polera.jpg",
       "tallas": [
-        "M"
+        "XL"
       ]
     },
     {
@@ -97,6 +97,28 @@
       "fotoMedidas": "img/productos/20261222-005014-gxa-medidas-polera.jpg",
       "tallas": [
         "XL"
+      ]
+    },
+    {
+      "perchero": false,
+      "precio": 44000,
+      "nombre": "SUPREME",
+      "vitrina": false,
+      "descripcion": ">100% algodón\n>cuello redondo\n>logo serigrafia al tacto \n>logo con brillos\n>lavar a mano",
+      "fotos": [
+        "img/productos/20261222-012413-76u-2.jpg",
+        "img/productos/20261222-012419-4n3-3.jpg",
+        "img/productos/20261222-012422-3ed-1.jpg"
+      ],
+      "colores": [
+        "BLANCO"
+      ],
+      "categoria": "Poleras",
+      "disponible": true,
+      "etiqueta": "Nuevo",
+      "fotoMedidas": "img/productos/20261222-012336-iki-medidas-polera.jpg",
+      "tallas": [
+        "M"
       ]
     },
     {
