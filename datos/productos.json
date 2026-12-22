@@ -718,7 +718,7 @@
         "BEIGE"
       ],
       "categoria": "Poleras",
-      "disponible": true,
+      "disponible": false,
       "fotoMedidas": "img/productos/20261114-181405-47x-medidas-polera.jpg",
       "medidasTallas": [],
       "tallas": [
@@ -1703,7 +1703,7 @@
         "crema"
       ],
       "categoria": "Poleras",
-      "disponible": true,
+      "disponible": false,
       "etiqueta": "",
       "fotoMedidas": "img/productos/20261113-171045-k0q-medidas-polera.jpg",
       "tallas": [
