@@ -2,6 +2,35 @@
   "productos": [
     {
       "perchero": false,
+      "precio": 44000,
+      "nombre": "GODSPEED",
+      "vitrina": false,
+      "descripcion": ">100% algodón\n>cuello redondo\n>logo serigrafia al tacto \n>logo con brillos\n>lavar a mano",
+      "fotos": [
+        "img/productos/20261221-230525-hs0-2.jpg",
+        "img/productos/20261221-230542-xx2-1.jpg",
+        "img/productos/20261221-230546-vkw-3.jpg"
+      ],
+      "colores": [
+        "NEGRO AGRISADO"
+      ],
+      "categoria": "Poleras",
+      "disponible": true,
+      "etiqueta": "Nuevo",
+      "fotoMedidas": "img/productos/20261221-230335-zoy-medidas-polera.jpg",
+      "medidasTallas": [
+        {
+          "talla": "XL",
+          "foto": "img/productos/20261221-230456-k0u-medidas-polera.jpg"
+        }
+      ],
+      "tallas": [
+        "M",
+        "XL"
+      ]
+    },
+    {
+      "perchero": false,
       "precio": 54000,
       "nombre": "MARTINE ROSE",
       "vitrina": false,
