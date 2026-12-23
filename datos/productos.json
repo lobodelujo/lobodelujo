@@ -584,7 +584,7 @@
         "NEGRO"
       ],
       "categoria": "Poleras",
-      "disponible": true,
+      "disponible": false,
       "fotoMedidas": "img/productos/20261219-215037-hft-medidas-polera.jpg",
       "medidasTallas": [
         {
@@ -611,7 +611,7 @@
         "BEIGE"
       ],
       "categoria": "Poleras",
-      "disponible": true,
+      "disponible": false,
       "fotoMedidas": "img/productos/20261219-172413-ghk-medidas-polera.jpg",
       "medidasTallas": [
         {
@@ -692,7 +692,7 @@
         "NEGRO"
       ],
       "categoria": "Accesorios",
-      "disponible": true
+      "disponible": false
     },
     {
       "perchero": false,
@@ -833,7 +833,7 @@
         "GRIS"
       ],
       "categoria": "Poleras",
-      "disponible": true,
+      "disponible": false,
       "fotoMedidas": "img/productos/20261205-012901-wo2-medidas-polera.jpg",
       "tallas": [
         "L"
@@ -978,7 +978,7 @@
         "BLANCO"
       ],
       "categoria": "Poleras",
-      "disponible": true,
+      "disponible": false,
       "fotoMedidas": "img/productos/20261128-201353-64i-medidas-polera.jpg",
       "medidasTallas": [
         {
@@ -1125,7 +1125,7 @@
         "VERDE BOTELLA / CAREY"
       ],
       "categoria": "Accesorios",
-      "disponible": true,
+      "disponible": false,
       "tallas": [
         "Única"
       ]
@@ -1231,7 +1231,7 @@
         "img/productos/20261113-185236-nc0-3.jpg"
       ],
       "categoria": "Poleras",
-      "disponible": true,
+      "disponible": false,
       "fotoMedidas": "img/productos/20261113-185158-zbz-medidas-polera.jpg",
       "tallas": [
         "XL"
@@ -1392,7 +1392,7 @@
         "azul eléctrico"
       ],
       "categoria": "Poleras",
-      "disponible": true,
+      "disponible": false,
       "fotoMedidas": "img/productos/20261113-181233-p8q-medidas-polera.jpg",
       "tallas": [
         "XL"
@@ -1563,7 +1563,7 @@
         "blanco"
       ],
       "categoria": "Poleras",
-      "disponible": true,
+      "disponible": false,
       "etiqueta": "",
       "fotoMedidas": "img/productos/20261112-185407-ix9-medidas-polera.jpg",
       "tallas": [
@@ -1986,8 +1986,7 @@
         }
       ],
       "tallas": [
-        "L",
-        "M"
+        "L"
       ]
     },
     {
