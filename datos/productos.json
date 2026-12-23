@@ -485,7 +485,7 @@
         "ROSADO"
       ],
       "categoria": "Poleras",
-      "disponible": true,
+      "disponible": false,
       "etiqueta": "Nuevo",
       "fotoMedidas": "img/productos/20261221-201431-4i7-medidas-polera.jpg",
       "medidasTallas": [],
@@ -1056,7 +1056,7 @@
         "GRIS"
       ],
       "categoria": "Poleras",
-      "disponible": true,
+      "disponible": false,
       "medidasTallas": [
         {
           "talla": "L",
@@ -1724,7 +1724,7 @@
         "azul acero"
       ],
       "categoria": "Polerones",
-      "disponible": true,
+      "disponible": false,
       "tallas": [
         "L",
         "XL"
@@ -1745,7 +1745,7 @@
         "AZUL MARINO"
       ],
       "categoria": "Poleras",
-      "disponible": true,
+      "disponible": false,
       "etiqueta": "",
       "fotoMedidas": "img/productos/20261113-155054-9kr-medidas-polera.jpg",
       "tallas": [
@@ -2096,7 +2096,7 @@
         "blanco"
       ],
       "categoria": "Poleras",
-      "disponible": true,
+      "disponible": false,
       "etiqueta": "",
       "fotoMedidas": "img/productos/20261113-161837-zy4-medidas-polera.jpg",
       "tallas": [
