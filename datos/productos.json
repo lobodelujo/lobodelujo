@@ -585,7 +585,6 @@
         }
       ],
       "tallas": [
-        "M",
         "XL"
       ]
     },
@@ -950,7 +949,7 @@
         "VERDE / BLANCO"
       ],
       "categoria": "Poleras",
-      "disponible": true,
+      "disponible": false,
       "fotoMedidas": "img/productos/20261205-001448-i8b-medidas-polera.jpg",
       "medidasTallas": [
         {
@@ -1026,7 +1025,7 @@
         "NEGRO"
       ],
       "categoria": "Gorras",
-      "disponible": true,
+      "disponible": false,
       "tallas": [
         "Única"
       ]
@@ -1562,7 +1561,7 @@
         "NEGRO"
       ],
       "categoria": "Poleras",
-      "disponible": true,
+      "disponible": false,
       "fotoMedidas": "img/productos/20261112-185049-ryf-medidas-polera.jpg",
       "tallas": [
         "L"
