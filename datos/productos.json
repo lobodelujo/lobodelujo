@@ -16,7 +16,7 @@
         "NEGRO"
       ],
       "categoria": "Poleras",
-      "disponible": true,
+      "disponible": false,
       "etiqueta": "Nuevo",
       "fotoMedidas": "img/productos/20261222-194212-cid-medidas-polera.jpg",
       "tallas": [
@@ -48,8 +48,7 @@
         }
       ],
       "tallas": [
-        "L",
-        "XL"
+        "L"
       ]
     },
     {
@@ -242,7 +241,6 @@
         }
       ],
       "tallas": [
-        "L",
         "XL"
       ]
     },
@@ -1654,7 +1652,7 @@
         "AZUL CIELO"
       ],
       "categoria": "Shorts",
-      "disponible": true,
+      "disponible": false,
       "etiqueta": "",
       "tallas": [
         "L"
@@ -2284,7 +2282,7 @@
         "blanco"
       ],
       "categoria": "Poleras",
-      "disponible": true,
+      "disponible": false,
       "etiqueta": "",
       "fotoMedidas": "img/productos/20261113-164702-flt-medidas-polera.jpg",
       "tallas": [
