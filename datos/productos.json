@@ -2243,7 +2243,7 @@
         "negro"
       ],
       "categoria": "Poleras",
-      "disponible": true,
+      "disponible": false,
       "fotoMedidas": "img/productos/20261113-162332-gyg-medidas-polera.jpg",
       "tallas": [
         "M"
