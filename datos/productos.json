@@ -729,7 +729,7 @@
         "ROSADO"
       ],
       "categoria": "Poleras",
-      "disponible": true,
+      "disponible": false,
       "fotoMedidas": "img/productos/20261211-203111-xk0-medidas-polera.jpg",
       "tallas": [
         "M"
@@ -753,7 +753,7 @@
         "NEGRO"
       ],
       "categoria": "Poleras",
-      "disponible": true,
+      "disponible": false,
       "fotoMedidas": "img/productos/20261211-184001-g15-medidas-polera.jpg",
       "medidasTallas": [
         {
