@@ -179,7 +179,7 @@
         "NEGRO"
       ],
       "categoria": "Poleras",
-      "disponible": true,
+      "disponible": false,
       "etiqueta": "Nuevo",
       "fotoMedidas": "img/productos/20261222-005421-41n-medidas-polera.jpg",
       "medidasTallas": [
@@ -1366,7 +1366,7 @@
         "BLANCO"
       ],
       "categoria": "Poleras",
-      "disponible": true,
+      "disponible": false,
       "fotoMedidas": "img/productos/20261113-182403-9pv-medidas-polera.jpg",
       "tallas": [
         "XL"
