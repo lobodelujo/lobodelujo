@@ -440,8 +440,7 @@
         }
       ],
       "tallas": [
-        "M",
-        "L"
+        "M"
       ]
     },
     {
@@ -2121,7 +2120,7 @@
         "negro"
       ],
       "categoria": "Poleras",
-      "disponible": true,
+      "disponible": false,
       "etiqueta": "",
       "fotoMedidas": "img/productos/20261113-172009-doi-medidas-polera-supreme.jpg",
       "tallas": [
