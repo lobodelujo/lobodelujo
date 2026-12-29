@@ -2,6 +2,35 @@
   "productos": [
     {
       "perchero": false,
+      "precio": 44000,
+      "nombre": "OFF WHITE",
+      "vitrina": false,
+      "descripcion": ">100% algodón\n>cuello redondo\n>logo serigrafia al tacto \n>lavar a mano",
+      "fotos": [
+        "img/productos/20261229-110110-qkv-2.jpg",
+        "img/productos/20261229-110105-ds7-1.jpg",
+        "img/productos/20261229-110116-7t9-3.jpg"
+      ],
+      "colores": [
+        "NEGRO"
+      ],
+      "categoria": "Poleras",
+      "disponible": true,
+      "etiqueta": "Nuevo",
+      "fotoMedidas": "img/productos/20261229-110004-wwz-medidas-polera.jpg",
+      "medidasTallas": [
+        {
+          "talla": "L",
+          "foto": "img/productos/20261229-110029-kkn-medidas-polera.jpg"
+        }
+      ],
+      "tallas": [
+        "S",
+        "L"
+      ]
+    },
+    {
+      "perchero": false,
       "precio": 52000,
       "nombre": "LOUIS VUITTON",
       "vitrina": false,
