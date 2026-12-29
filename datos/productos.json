@@ -779,7 +779,7 @@
         "NEGRO"
       ],
       "categoria": "Poleras",
-      "disponible": true,
+      "disponible": false,
       "fotoMedidas": "img/productos/20261210-181638-mu1-medidas-polera.jpg",
       "tallas": [
         "L"
@@ -1882,7 +1882,7 @@
         "gris"
       ],
       "categoria": "Poleras",
-      "disponible": true,
+      "disponible": false,
       "etiqueta": "",
       "fotoMedidas": "img/productos/20261113-155417-iz2-medidas-polera.jpg",
       "tallas": [
@@ -1996,7 +1996,7 @@
         "negro"
       ],
       "categoria": "Poleras",
-      "disponible": true,
+      "disponible": false,
       "fotoMedidas": "img/productos/20261113-160732-jkr-medidas-polera.jpg",
       "medidasTallas": [
         {
