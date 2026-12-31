@@ -81,7 +81,7 @@
         "NEGRO"
       ],
       "categoria": "Poleras",
-      "disponible": true,
+      "disponible": false,
       "etiqueta": "Nuevo",
       "fotoMedidas": "img/productos/20261229-110004-wwz-medidas-polera.jpg",
       "medidasTallas": [
@@ -154,7 +154,7 @@
         "ROSADO SALMON"
       ],
       "categoria": "Poleras",
-      "disponible": true,
+      "disponible": false,
       "etiqueta": "Nuevo",
       "fotoMedidas": "img/productos/20261222-192532-nnm-medidas-polera.jpg",
       "medidasTallas": [
@@ -182,7 +182,7 @@
         "BLANCO"
       ],
       "categoria": "Poleras",
-      "disponible": true,
+      "disponible": false,
       "etiqueta": "Nuevo",
       "fotoMedidas": "img/productos/20261222-014429-egj-medidas-polera.jpg",
       "tallas": [
@@ -407,7 +407,7 @@
         "ROSADO"
       ],
       "categoria": "Poleras",
-      "disponible": true,
+      "disponible": false,
       "etiqueta": "Nuevo",
       "fotoMedidas": "img/productos/20261221-235537-hkp-medidas-polera.jpg",
       "tallas": [
@@ -429,7 +429,7 @@
         "NEGRO"
       ],
       "categoria": "Poleras",
-      "disponible": true,
+      "disponible": false,
       "etiqueta": "Nuevo",
       "fotoMedidas": "img/productos/20261221-234222-1p2-medidas-polera.jpg",
       "medidasTallas": [
@@ -492,7 +492,6 @@
         }
       ],
       "tallas": [
-        "M",
         "L"
       ]
     },
@@ -893,7 +892,7 @@
         "NEGRO"
       ],
       "categoria": "Poleras",
-      "disponible": true,
+      "disponible": false,
       "fotoMedidas": "img/productos/20261210-174648-5l9-medidas-polera.jpg",
       "medidasTallas": [
         {
@@ -2163,7 +2162,7 @@
         "blanco"
       ],
       "categoria": "Poleras",
-      "disponible": true,
+      "disponible": false,
       "etiqueta": "",
       "fotoMedidas": "img/productos/20261113-161518-jz8-medidas-polera.jpg",
       "tallas": [
